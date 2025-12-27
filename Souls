@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZixsoulS</title>
+  <!-- خط شبيه دارك سولز -->
+  <link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'UnifrakturMaguntia', blackletter, serif;
+      background: radial-gradient(circle at top, #111827, #020617);
+      color: #eee;
+      text-align: center;
+      direction: rtl;
+    }
+    header {
+      padding: 40px 20px;
+      font-size: 2.4rem;
+    }
+    p {
+      margin: 10px 0 20px 0;
+      font-size: 1rem;
+      color: #ccc;
+    }
+    button {
+      padding: 15px 30px;
+      font-size: 1.1rem;
+      background: #a00;
+      color: #fff;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: transform 0.1s;
+    }
+    button:active {
+      transform: scale(0.97);
+    }
+    img {
+      margin-top: 20px;
+      max-width: 80%;
+      border-radius: 12px;
+      display: none;
+    }
+    footer {
+      margin-top: 30px;
+      font-size: 0.8rem;
+      color: #999;
+    }
+  </style>
+</head>
+<body>
+
+<header>ZixsoulS</header>
+<p>Prepare Yourself</p>
+<button id="beginBtn">BEGIN</button>
+<img id="solaire" src="https://i.imgur.com/WfZxZ9Q.png" alt="Solaire of Astora">
+<footer>© 2025 ZixsoulS</footer>
+
+<script>
+  const btn = document.getElementById('beginBtn');
+  const img = document.getElementById('solaire');
+  btn.addEventListener('click', () => {
+    img.style.display = 'block';
+    img.scrollIntoView({behavior: "smooth"});
+  });
+</script>
+
+</body>
+</html>
